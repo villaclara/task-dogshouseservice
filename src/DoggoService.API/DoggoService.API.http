@@ -1,0 +1,47 @@
+@DoggoService.API_HostAddress = https://localhost:7247
+
+GET {{DoggoService.API_HostAddress}}/ping/
+
+"Dogshouseservice.Version1.0.1"
+
+###
+GET {{DoggoService.API_HostAddress}}/dogs
+Accept: application/json
+
+###
+GET {{DoggoService.API_HostAddress}}/dogs?pageNumber=1&pageSize=2
+Accept: application/json
+
+###
+GET {{DoggoService.API_HostAddress}}/dogs?pageNumber=1&pageSize=2&attribute=weight&order=desc
+Accept: application/json
+
+###
+POST {{DoggoService.API_HostAddress}}/dog
+Content-Type: application/json
+{
+  "name": "Browny",
+  "color": "red&amber",
+  "tail_length": 22,
+  "weight": 32
+}
+
+###
+POST {{DoggoService.API_HostAddress}}/dog
+Content-Type: application/json
+{
+  "tailLength": -10,
+  "weight": -32
+}
+
+###
+POST {{DoggoService.API_HostAddress}}/dog
+Content-Type: application/json
+{
+  "name": 111,
+  "color": "red&amber",
+  "tailLength": 22,
+  "weight": 32
+}
+
+###
